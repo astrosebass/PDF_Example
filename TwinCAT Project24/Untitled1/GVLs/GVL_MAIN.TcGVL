@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4024.13">
+  <GVL Name="GVL_MAIN" Id="{694a0076-ba8d-44d9-ab23-62c41df01fee}">
+    <Declaration><![CDATA[{attribute 'qualified_only'}
+VAR_GLOBAL
+	
+	stJavasCript			: ST_JavasCript;
+
+
+
+END_VAR]]></Declaration>
+  </GVL>
+</TcPlcObject>
